@@ -18,7 +18,7 @@
 
 ###  O que cada integrante vai fazer (um por um):
 
-####  Capitão (Estrutura Base do Banco)
+####  Stark (Estrutura Base do Banco)
 * **Arquivo:** `schema.sql` (Parte 1)
 * **Semanas 1 e 2:** Conversar com Stark e Fênix para definir quais informações o sistema vai guardar.
 * **Semanas 1 e 2:** Criar o arquivo `schema.sql` aqui dentro e escrever o comando SQL (`CREATE TABLE`) da tabela `usuarios` (com id, nome, email e senha).
