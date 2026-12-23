@@ -1,6 +1,6 @@
 #  Área do Backend (Python + FastAPI)
 
-**Responsáveis:** Stark & Capitão
+**Responsáveis:** Stark 
 
 ### O que fazer aqui dentro:
 * **`app/core/`**: Configurações de segurança, senhas (Argon2) e tokens (JWT) — *Exclusivo Stark*.
@@ -20,7 +20,7 @@
 * **Semanas 3 e 4:** Criar o arquivo `app/core/security.py` para proteger senhas (Argon2) e gerar o passe de acesso (Token JWT), além de revisar o código enviado pelo Capitão.
 * **Semanas 7 e 8:** Criar testes automáticos dentro da pasta `tests/` usando Pytest para garantir que nada quebre.
 
-####  Capitão (Backend Core)
+####  Stark (Backend Core)
 * **Arquivos:** Pasta `app/models/` e pasta `app/routes/`
 * **Semanas 3 e 4:** Criar dentro de `app/models/` os arquivos em Python que representam as tabelas do MySQL.
 * **Semanas 3 e 4:** Criar dentro de `app/routes/` as rotas para **cadastrar, listar, editar e apagar** registros (CRUD), testando tudo pelo navegador através do endereço `/docs` (Swagger).

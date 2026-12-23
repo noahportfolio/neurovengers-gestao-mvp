@@ -1,6 +1,6 @@
 #  Área do Frontend (Telas do Site)
 
-**Responsáveis:** Motoqueiro Fantasma & Dr. Estranho
+**Responsáveis:** Capitão América, Motoqueiro Fantasma & Dr. Estranho
 
 ### O que fazer aqui dentro:
 * **`index.html` e `dashboard.html`**: Estrutura das páginas em HTML5.
@@ -24,7 +24,7 @@
 * **Semanas 3 e 4:** Criar a página inicial de Login (`index.html`) com campos de e-mail e senha.
 * **Semanas 3 e 4:** Criar o arquivo `css/style.css` definindo as cores, fontes, botões e garantindo que o site fique bonito tanto no computador quanto no celular.
 
-####  Motoqueiro Fantasma (Tela Principal de Gestão — Apoio Delimitado)
+####  Capitão (Tela Principal de Gestão — Apoio Delimitado)
 * **Arquivo:** `dashboard.html`
 * **Semanas 3 e 4:** Criar a estrutura HTML da tela principal (`dashboard.html`) com um formulário simples para cadastrar novos itens e uma tabela onde os registros aparecem, puxando o estilo criado pelo Motoqueiro Fantasma.
 
